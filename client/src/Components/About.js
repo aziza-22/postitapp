@@ -1,9 +1,5 @@
 const About = () => {
-  return (
-    <div>
-      <h2>Aziza Ahmed</h2>
-    </div>
-  );
+  return <div></div>;
 };
 
 export default About;
