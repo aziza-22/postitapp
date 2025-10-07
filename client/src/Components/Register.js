@@ -13,8 +13,10 @@ import {
   Input,
   Form,
 } from "reactstrap";
+import { useSelector } from "react-redux";
 
 const Register = () => {
+  const userList = useSelector((state) => state.users.value);
   const {
     register,
     handleSubmit,
@@ -73,6 +75,38 @@ const Register = () => {
           </Col>
         </Row>
       </Form>
+      <Row>
+        <Col md={6}>
+          List of Users:
+          <table className="table">
+            <thead>
+              <tr key={userList.email}>
+                <th>Email </th>
+                <th>Name</th>
+                <th>Password</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                {userList.map((user) => (
+                  <tr key={user.email}>
+                    <td>{user.name}</td>
+                    <td>{user.email}</td>
+                    <td>{user.password}</td>
+                    <td>
+                      <Button>{user.action} Delete</Button>
+                    </td>
+                    <td>
+                      <Button>{user.action} Update</Button>
+                    </td>
+                  </tr>
+                ))}
+              </tr>
+            </tbody>
+          </table>
+        </Col>
+      </Row>
     </Container>
   );
 };
