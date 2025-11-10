@@ -63,41 +63,6 @@ a:hover {
   background-size: cover;
   background-repeat: no-repeat; */
 }
-.header {
-  display: flex;
-
-  align-items: center; /* Vertically align items */
-
-  padding: 10px;
-
-  background-color: #f8f9fa;
-}
-
-.nav {
-  display: flex;
-
-  align-items: center; /* Vertically align items */
-}
-
-.logo {
-  height: 50px; /* Adjust the logo size as needed */
-}
-.nav-link a {
-  color: inherit;
-
-  text-decoration: none;
-}
-.nav a {
-  text-decoration: none; /* Remove underline */
-
-  color: #000; /* Set text color */
-
-  margin: 0 15px; /* Add spacing between links */
-}
-
-.nav a:hover {
-  color: #007bff; /* Change color on hover (optional) */
-}
 
 .loginImage {
   height: 100%;
@@ -168,10 +133,7 @@ body {
   padding: 20px;
   text-align: center;
 }
-.loginsmall {
-  width: 150px;
-  height: 200px;
-}
+
 .page {
   display: flex;
   flex-direction: column;
@@ -259,4 +221,46 @@ body {
 .error {
   color: red;
   font-size: small;
+}
+.loginsmall {
+  width: 150px;
+  height: 200px;
+}
+
+.header {
+  display: flex;
+
+  align-items: center; /* Vertically align items */
+
+  padding: 10px;
+
+  background-color: #f8f9fa;
+}
+
+.nav {
+  display: flex;
+
+  align-items: center; /* Vertically align items */
+}
+
+.logo {
+  height: 50px; /* Adjust the logo size as needed */
+}
+
+.nav a {
+  text-decoration: none; /* Remove underline */
+
+  color: #000; /* Set text color */
+
+  margin: 0 15px; /* Add spacing between links */
+}
+
+.nav a:hover {
+  color: #007bff; /* Change color on hover (optional) */
+}
+
+.nav-link a {
+  color: inherit;
+
+  text-decoration: none;
 }
